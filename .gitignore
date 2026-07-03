@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+**/.venv/
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# VS Code / IntelliJ
+.vscode/
+.idea/
+
+# Zip files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads
+uploads/
+
+# Jupyter
+.ipynb_checkpoints/
